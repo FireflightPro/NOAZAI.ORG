@@ -126,7 +126,11 @@ ul { list-style: none; margin: 0; padding: 0; }
   color: var(--color-navy-050);
 }
 .nav-links a.is-active { color: oklch(97% 0.01 90); }
-.nav-links a:hover { color: #fff; }
+.nav-links a:hover { color: #fff;}
+
+.contact-link a { color: #02224e; font-weight: 600;}
+.contact-link a.is-active { color: #013683; font-weight: 600;}
+.contact-link a:hover { color: #47c6fb;}
 
 /* Hamburger button: hidden on desktop, shown at the mobile breakpoint */
 .nav-toggle {
